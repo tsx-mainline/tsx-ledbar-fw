@@ -1,23 +1,24 @@
-tsx-xx60-linux: mainline Linux and a Home Assistant kiosk for Crestron
-TSW-760 / TSW-1060 / TSS-10 touch panels
+tsx-ledbar-fw: open firmware for the Crestron USB LED bar, and the tools
+that load it
 Copyright (C) 2026 the tsx-mainline contributors
 
-The files in this repository (installer/, rootfs/, kernel/ build scripts,
-provision/, tools/, docs/, ci/ and the other files written for this project)
-are free software; you can redistribute them and/or modify them under the
-terms of the GNU General Public License as published by the Free Software
-Foundation; either version 2 of the License, or (at your option) any later
-version (SPDX-License-Identifier: GPL-2.0-or-later).
+The files in this repository (fw/, panel/, tools/, qemu/, tests/, docs/ and
+the other files written for this project) are free software; you can
+redistribute them and/or modify them under the terms of the GNU General
+Public License as published by the Free Software Foundation; either version 2
+of the License, or (at your option) any later version
+(SPDX-License-Identifier: GPL-2.0-or-later).
 
 This program is distributed in the hope that it will be useful, but WITHOUT
 ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
 FOR A PARTICULAR PURPOSE. See the GNU General Public License below for more
 details.
 
-The kernel fork this project builds (github.com/tsx-mainline/linux, based on
-Linux itself) keeps the Linux kernel's own license, GPL-2.0 with the syscall
-note; see that repository's COPYING file. Third-party software downloaded at
-build time keeps its own license.
+The firmware image links libopencm3 (github.com/libopencm3/libopencm3,
+LGPL-3.0-or-later) and the C library newlib. They are not in this repository.
+The build gets them, and they keep their own licenses. The stock firmware of
+the LED bar is Crestron software. It is not in this repository and not in a
+release.
 
 The full text of the GNU General Public License version 2 follows.
 
